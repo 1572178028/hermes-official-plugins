@@ -1,0 +1,36 @@
+weixin/tests/test_weixin_plaintext_approval_replies.py
+  d9819768833d594a 1-108
+weixin/adapter.py
+  d9819768833d594a 31,1050-1053,1055,1096
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "08aefb0254ccac528b3064b025174cbe3370df09",
+  "prompts": {
+    "d9819768833d594a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25a2c-5aa3-7b53-817a-b1e1296c0cb9",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "1572178028",
+      "messages": [],
+      "total_additions": 115,
+      "total_deletions": 6,
+      "accepted_lines": 115,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "weixin/tests/test_weixin_plaintext_approval_replies.py": {
+          "additions": 108,
+          "accepted_lines": 108
+        },
+        "weixin/adapter.py": {
+          "additions": 7,
+          "deletions": 6,
+          "accepted_lines": 7
+        }
+      }
+    }
+  }
+}
